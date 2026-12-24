@@ -3,6 +3,16 @@
 Pixel-art landscapes for Neovim: mountains, aurora, desert, city, lighthouse, rain, village and space.
 Each one is drawn from a seed and fits any size. Needs `termguicolors`.
 
+| mountains | aurora |
+|---|---|
+| ![mountains](images/mountains.png) | ![aurora](images/aurora.png) |
+| **desert** | **city** |
+| ![desert](images/desert.png) | ![city](images/city.png) |
+| **lighthouse** | **rain** |
+| ![lighthouse](images/lighthouse.png) | ![rain](images/rain.png) |
+| **village** | **space** |
+| ![village](images/village.png) | ![space](images/space.png) |
+
 ## Install
 
 ```lua
