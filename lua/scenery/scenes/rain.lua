@@ -1,5 +1,5 @@
 -- Rainy forest at night: misty layers of firs under storm clouds, a lit cabin, puddles, slanted rain.
-local U = require("scenes.util")
+local U = require("scenery.util")
 local floor, abs, max, min, exp, sqrt = math.floor, math.abs, math.max, math.min, math.exp, math.sqrt
 local hex, mix, clamp, hash = U.hex, U.mix, U.clamp, U.hash
 

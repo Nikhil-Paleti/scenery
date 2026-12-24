@@ -1,4 +1,4 @@
--- Shared helpers for the start-screen scenes: color math, deterministic noise, sky, stars, moon.
+-- Shared helpers for the scenes: color math, deterministic noise, sky, stars, moon.
 local M = {}
 
 local floor, sin, sqrt, abs, max, exp = math.floor, math.sin, math.sqrt, math.abs, math.max, math.exp

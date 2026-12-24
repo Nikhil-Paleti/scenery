@@ -1,5 +1,5 @@
 -- Moonlit mountain lake: snowy peaks, a misty mid range, pine forests on the shore, and a reflecting lake.
-local U = require("scenes.util")
+local U = require("scenery.util")
 local floor, abs, max, min, exp = math.floor, math.abs, math.max, math.min, math.exp
 local hex, mix, clamp, hash = U.hex, U.mix, U.clamp, U.hash
 

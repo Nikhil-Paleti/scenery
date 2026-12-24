@@ -1,5 +1,5 @@
 -- Desert dusk: a striped retro sun over distant mesas, rim-lit dunes, and saguaro cacti.
-local U = require("scenes.util")
+local U = require("scenery.util")
 local floor, sin, abs, max, min, sqrt, exp = math.floor, math.sin, math.abs, math.max, math.min, math.sqrt, math.exp
 local hex, mix, clamp, hash = U.hex, U.mix, U.clamp, U.hash
 

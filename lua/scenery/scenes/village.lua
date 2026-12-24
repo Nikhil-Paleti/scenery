@@ -1,5 +1,5 @@
 -- Snowy village at night: snow-roofed houses with warm windows, a church steeple, pines, and falling snow.
-local U = require("scenes.util")
+local U = require("scenery.util")
 local floor, sin, abs, max, min, exp = math.floor, math.sin, math.abs, math.max, math.min, math.exp
 local hex, mix, clamp, hash = U.hex, U.mix, U.clamp, U.hash
 

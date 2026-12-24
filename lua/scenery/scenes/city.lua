@@ -1,5 +1,5 @@
 -- City at night: a skyline with lit windows, spires, water towers and a billboard over a reflecting river.
-local U = require("scenes.util")
+local U = require("scenery.util")
 -- Short, branchy per-pixel code: the interpreter beats trace compilation here.
 if jit then
   jit.off(true, true)

@@ -1,5 +1,5 @@
 -- Northern lights: rayed green-to-purple aurora curtains over a distant range, a pine forest and snow drifts.
-local U = require("scenes.util")
+local U = require("scenery.util")
 local floor, sin, abs, max, min, exp, sqrt = math.floor, math.sin, math.abs, math.max, math.min, math.exp, math.sqrt
 local hex, mix, clamp, hash, noise = U.hex, U.mix, U.clamp, U.hash, U.noise1
 

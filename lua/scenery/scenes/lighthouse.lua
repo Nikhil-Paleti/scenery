@@ -1,5 +1,5 @@
 -- Lighthouse: a striped tower on a moonlit headland, its beam sweeping over a rolling sea.
-local U = require("scenes.util")
+local U = require("scenery.util")
 local floor, abs, max, min, exp, sqrt = math.floor, math.abs, math.max, math.min, math.exp, math.sqrt
 local hex, mix, clamp, hash = U.hex, U.mix, U.clamp, U.hash
 

@@ -1,5 +1,5 @@
 -- Deep space: a banded, ringed gas giant lit from one side, a small moon, a nebula wash and a dense starfield.
-local U = require("scenes.util")
+local U = require("scenery.util")
 -- The per-pixel code here is branchy and runs only ~2.5k times; the interpreter beats trace compilation.
 if jit then
   jit.off(true, true)
